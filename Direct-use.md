@@ -27,8 +27,7 @@ async def go():
 
     for _ in range(10):
         await asyncio.sleep(0.005)
-        await client.track_metric('Something',
-                                  randint(0, 200))
+        await client.track_metric('Something', 200)
 
     await client.track_request(str(uuid.uuid4()),
                                'Example',
