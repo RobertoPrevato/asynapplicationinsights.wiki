@@ -8,3 +8,8 @@ This repository contains an unofficial Python SDK for Application Insights with 
 * web requests to Application Insights REST api are done using `aiohttp` HTTP client
 * queued messages can be flushed in groups of 500 (like in the official Python SDK)
 * middleware for `aiohttp` web framework
+
+## Installation
+```bash
+pip install asynapplicationinsights
+```
