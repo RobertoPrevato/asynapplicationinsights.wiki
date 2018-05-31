@@ -1,4 +1,4 @@
-# Welcome to the asynapplicationinsights wiki!
+# Welcome to asynapplicationinsights wiki!
 The official [Python SDK](https://github.com/Microsoft/ApplicationInsights-Python) for [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/) from Microsoft is designed to work with both 2.x and 3.x versions of Python language.
 
 This repository contains an unofficial Python SDK for Application Insights with support for `asyncio` and `async/await` syntax, targeting Python >=3.6.
