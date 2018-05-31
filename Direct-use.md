@@ -1,5 +1,5 @@
 ## Direct use
-This example shows how to use a client for Azure Application Insights directly.
+This page describes how to use a client for Azure Application Insights directly, in code.
 
 ```python
 import uuid
@@ -33,7 +33,7 @@ async def go():
 
     await client.track_request(str(uuid.uuid4()),
                                'Example',
-                               'http://localhost:44666/like/123456',
+                               'http://localhost:44555/like/123456',
                                True,
                                datetime.utcnow() + timedelta(seconds=-10),
                                duration=125,
