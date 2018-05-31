@@ -1,5 +1,6 @@
 This page describes how to use a client for Azure Application Insights directly, in code.
 
+## Code example
 ```python
 import uuid
 import asyncio
