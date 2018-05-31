@@ -1,4 +1,3 @@
-## Direct use
 This page describes how to use a client for Azure Application Insights directly, in code.
 
 ```python
