@@ -57,7 +57,7 @@ def somewhere_later_in_code():
         # NOTE: implement here your logic to return user context information by request,
         # integrate with your authentication strategy; read context from request object
         return User('11',   # account id
-                    '555',  # anonymous user id (see note below)
+                    '555',  # anonymous user id
                     '1234') # session id
 
     # app is an instance of aiohttp.web.Application:
