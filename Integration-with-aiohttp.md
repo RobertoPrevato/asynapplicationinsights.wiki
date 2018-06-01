@@ -36,6 +36,8 @@ This parameter lets specify which response status codes should be logged as 'req
 #### user_getter
 This parameter lets specify [user and session context](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-usage-overview) for logged requests, according to your service's notion of unique users and sessions. It is a function that gets called with a request as input, after it has been processed by others middlewares, so that user context can be populated and logged request processing time includes this operation.
 
+**Note** the [official Application Insights documentation](https://github.com/Microsoft/ApplicationInsights-Home/blob/master/EndpointSpecs/Schemas/Docs/ContextTagKeys.md) says that user id is used for anonymous users, while account id for known users.
+
 _The following context keys (tags) are set when user context is specified_
 * ai.user.accountId
 * ai.user.id
