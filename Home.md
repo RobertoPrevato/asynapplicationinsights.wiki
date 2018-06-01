@@ -18,3 +18,4 @@ This repository contains an unofficial Python SDK for Application Insights with 
 ```bash
 pip install asynapplicationinsights
 ```
+
