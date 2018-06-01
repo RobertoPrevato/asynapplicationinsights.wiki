@@ -2,8 +2,6 @@ This page describes how to use a client for Azure Application Insights directly,
 
 ## Methods
 ### track_event
-Logs a single event.
-
 ```python
     async def track_event(self,
                           name,
