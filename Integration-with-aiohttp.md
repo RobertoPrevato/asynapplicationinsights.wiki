@@ -1,5 +1,4 @@
 The library includes a middleware for web applications implemented using `aiohttp` web framework.
-Note: the middleware should be registered before any other middleware, to measure the time spent in other middlewares when telemetry information is collected.
 
 ```python
 from asynapplicationinsights.aiohttp import use_application_insights
@@ -10,7 +9,9 @@ instrumentation_key = '<YOUR INSTRUMENTATION KEY>'
 use_application_insights(app, instrumentation_key)
 ```
 
-The middleware logs every web request and exceptions that might happen while processing requests, and attaches an instance of telemetry client to the application object. Messages are queued in a `asyncio` queue and flushed when the queue reaches `500` messages and when the application stops. It is also possible to flush messages using:
+The middleware logs every web request and exceptions that might happen while processing requests, and attaches an instance of telemetry client to the application object. *Note:* the middleware should be registered before any other middleware, to measure the time spent in other middlewares when telemetry information is collected.
+
+Messages are queued in a `asyncio` queue and flushed when the queue reaches `500` messages and when the application stops. It is also possible to flush messages using:
 
 ```python
 await app.ai_client.flush()
