@@ -9,6 +9,10 @@ This repository contains an unofficial Python SDK for Application Insights with 
 * queued messages can be flushed in groups of 500 (like in the official Python SDK)
 * middleware for `aiohttp` web framework
 
+## How to use
+* [using the client for Application Insights directly](https://github.com/RobertoPrevato/asynapplicationinsights/wiki/Direct-use)
+* [using the included middleware](https://github.com/RobertoPrevato/asynapplicationinsights/wiki/Integration-with-aiohttp) for [aiohttp](https://docs.aiohttp.org/en/stable/web.html) web framework
+
 ## Installation
 ```bash
 pip install asynapplicationinsights
