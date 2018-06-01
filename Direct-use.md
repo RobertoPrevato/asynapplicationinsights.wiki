@@ -140,8 +140,6 @@ Logs a single web request.
         """
 ```
 
-### track_
-
 ## Code example
 ```python
 import uuid
@@ -192,5 +190,4 @@ async def go():
 
 
 loop.run_until_complete(go())
-
 ```
