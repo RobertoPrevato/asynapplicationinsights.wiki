@@ -1,4 +1,5 @@
 The library includes a middleware for web applications implemented using `aiohttp` web framework.
+Note: the middleware should be registered before any other middleware, to measure the time spent in other middlewares when telemetry information is collected.
 
 ```python
 from asynapplicationinsights.aiohttp import use_application_insights
@@ -26,7 +27,9 @@ from asynapplicationinsights.entities import User
 def somewhere_later_in_code():
     # ...
     def user_getter(request) -> User:
-        # TODO: implement here your logic to return user context information by request
+        #
+        # NOTE: implement here your logic to return user context information by request,
+        # integrate with your authentication strategy; read context from request object
         return User('11',   # account id
                     '555',  # anonymous user id (see note below)
                     '1234') # session id
