@@ -17,8 +17,7 @@ Messages are queued in a `asyncio` queue and flushed when the queue reaches `500
 await app.ai_client.flush()
 ```
 
-## Optional but recommended
-### Define logic to include user and session id information in telemetry
+## Define logic to include user and session id information in telemetry
 Azure Application Insights include features for service usage analysis, [including users and sessions](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-usage-overview). To include user and session information for requests logged on the server side, it's possible to define the function that, given a request, returns an object with such information.
 
 ```python
@@ -39,5 +38,5 @@ def somewhere_later_in_code():
     use_application_insights(app, 'YOUR INSTRUMENTATION KEY', user_getter=user_getter)
 ```
 
-#### Note about account id and anonymous user id
+### Note about account id and anonymous user id
 Application Insights documentation says to either provide an account id or an 'anonymous user id'; it's a bit unclear to me why user and account id are treated as mutually exclusive, but that's it. I didn't try, yet, to populate both and see what happens (_TODO_).
