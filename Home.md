@@ -18,6 +18,3 @@ This repository contains an unofficial Python SDK for Application Insights with 
 ```bash
 pip install asynapplicationinsights
 ```
-
-## Useful links
-* [Context tags](https://github.com/Microsoft/ApplicationInsights-Home/blob/master/EndpointSpecs/Schemas/Docs/ContextTagKeys.md)
