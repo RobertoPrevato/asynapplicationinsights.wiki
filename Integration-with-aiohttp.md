@@ -63,6 +63,3 @@ def somewhere_later_in_code():
     # app is an instance of aiohttp.web.Application:
     use_application_insights(app, 'YOUR INSTRUMENTATION KEY', user_getter=user_getter)
 ```
-
-### Note about account id and anonymous user id
-Application Insights documentation says to either provide an account id or an 'anonymous user id'; it's a bit unclear to me why user and account id are treated as mutually exclusive, but that's it. I didn't try, yet, to populate both and see what happens (_TODO_).
