@@ -3,6 +3,8 @@ The official [Python SDK](https://github.com/Microsoft/ApplicationInsights-Pytho
 
 This repository contains an unofficial Python SDK for Application Insights with support for `asyncio` and `async/await` syntax, targeting Python >=3.6 and also taking advantage of support for type hinting, available since recent versions of Python language.
 
+The preparation of this library has been described here: [https://robertoprevato.github.io/Using-Azure-Application-Insights-with-aiohttp/](https://robertoprevato.github.io/Using-Azure-Application-Insights-with-aiohttp/).
+
 ## Features
 * asyncio and async/await support
 * support for type hinting from `typing` built-in module
